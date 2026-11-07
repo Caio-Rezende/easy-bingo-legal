@@ -1,18 +1,18 @@
 # Terms of Service
 
-Last updated: 2026-06-08
+Last updated: 2026-11-07
 
-These Terms of Service govern your use of the Easy Bingo application.
+These Terms of Service govern your use of the Bingowl application.
 
 ## Acceptance of Terms
 
-By using Easy Bingo, you agree to these Terms.
+By using Bingowl, you agree to these Terms.
 
 If you do not agree, do not use the app.
 
 ## Service Description
 
-Easy Bingo currently provides Solo Mode functionality to scan bingo cards and assist game tracking.
+Bingowl currently provides Solo Mode functionality to scan bingo cards and assist game tracking.
 
 This version does not include audio features, paid plans, or in-app advertising.
 
@@ -30,7 +30,7 @@ You agree to:
 
 ## Intellectual Property
 
-All rights related to the Easy Bingo app, branding, and software remain with the project owners or licensors.
+All rights related to the Bingowl app, branding, and software remain with the project owners or licensors.
 
 ## Availability and Changes
 
@@ -46,7 +46,7 @@ We do not guarantee uninterrupted operation or error-free performance on every d
 
 ## Limitation of Liability
 
-To the extent permitted by law, Easy Bingo and its maintainers are not liable for indirect, incidental, or consequential damages arising from app use.
+To the extent permitted by law, Bingowl and its maintainers are not liable for indirect, incidental, or consequential damages arising from app use.
 
 ## Termination
 
@@ -60,9 +60,7 @@ Update this section with your actual jurisdiction before final store submission.
 
 ## Contact
 
-For legal or support inquiries:
-
-- Email: caio.appelt@gmail.com
+For legal or support inquiries, open an issue at [github.com/Caio-Rezende/easy-bingo-legal/issues](https://github.com/Caio-Rezende/easy-bingo-legal/issues). Issues are public — please don't include personal information.
 
 ## Changes to Terms
 

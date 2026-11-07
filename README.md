@@ -1,23 +1,24 @@
-# Easy Bingo Legal
+# Bingowl Legal
 
-Repositorio publico para os documentos legais oficiais do Easy Bingo.
+Repositorio publico para os documentos legais e de suporte oficiais do Bingowl – Bingo Card Scanner (iOS e Android).
 
 ## Documentos
 
 - [Privacy Policy](./privacy-policy.md)
 - [Terms of Service](./terms-of-service.md)
+- [Support](./support.md)
 
 ## Publicacao via GitHub Pages
 
-1. No GitHub, abrir Settings > Pages.
-2. Em Build and deployment, selecionar Deploy from a branch.
-3. Escolher branch `main` e folder `/ (root)`.
-4. Salvar e aguardar publicacao.
+Publicado a partir da branch `main`, pasta `/ (root)` (Settings > Pages).
 
-Depois de publicado, usar URLs estaveis nas lojas:
+URLs estaveis usadas na App Store e no Google Play:
 
-- `https://<usuario>.github.io/easy-bingo-legal/privacy-policy`
-- `https://<usuario>.github.io/easy-bingo-legal/terms-of-service`
+- Privacy Policy URL: `https://caio-rezende.github.io/easy-bingo-legal/privacy-policy`
+- Support URL: `https://caio-rezende.github.io/easy-bingo-legal/support`
+- Terms: `https://caio-rezende.github.io/easy-bingo-legal/terms-of-service`
+
+Contato e suporte: GitHub Issues deste repositorio (publicas).
 
 ## Regra de manutencao
 
